@@ -10,7 +10,7 @@
 <p align="left">
   <a href="https://t.me/nexus_connect_beta"><img src="https://img.shields.io/badge/Telegram-Чат%20проекта-2CA5E0?style=for-the-badge&logo=telegram" alt="Telegram" /></a>
   <a href="https://t.me/nexus_connect_support_bot"><img src="https://img.shields.io/badge/Скачать%20в%20боте-@nexus__connect__support__bot-blueviolet?style=for-the-badge&logo=telegram" alt="Bot" /></a>
-  <img src="https://img.shields.io/badge/База-Google%20Antigravity%202.35%2B-8A2BE2?style=for-the-badge" alt="Base" />
+  <img src="https://img.shields.io/badge/База-Google%20Antigravity%202.37%2B-8A2BE2?style=for-the-badge" alt="Base" />
   <img src="https://img.shields.io/badge/Аккаунты-Поддержка%20РФ-2ea44f?style=for-the-badge" alt="Accounts" />
   <img src="https://img.shields.io/badge/ОС-Windows%20%7C%20Linux-0078D6?style=for-the-badge&logo=linux" alt="Platform" />
 </p>
@@ -19,10 +19,11 @@
 
 ### 💡 Что это такое?
 
-**NEXUS IDE Ultimate** — это специальная модифицированная редакция **Google Antigravity (линейки 2.35+)**, полностью адаптированная для стабильной работы разработчиков из России.
+**NEXUS IDE Ultimate** — это специальная модифицированная редакция **Google Antigravity (линейки 2.37+)**, полностью адаптированная для стабильной работы разработчиков из России.
 
 По своей сути это **тот самый мощный Antigravity со всеми возможностями AI-кодинга и доступом к моделям Gemini**, но избавленный от главных региональных проблем:
 * **Работает с российскими Google-аккаунтами:** не нужно регистрировать зарубежные почты или искать обходные пути — вы просто входите под своим личным Gmail-аккаунтом.
+* **Встроенная временная почта прямо в Antigravity (новое в 2.37+):** можно создавать одноразовые почтовые ящики прямо внутри редактора без переключения в браузер.
 * **Без бесконечного спиннера авторизации:** исправлена проблема зависания окна входа, с которой сталкивается большинство пользователей в РФ.
 * **Без навязчивых анкет Google на старте:** программа открывается сразу в главное рабочее меню, пропуская блокирующие проверки и опросы.
 * **Полная русификация из коробки:** интерфейс уже переведён на русский язык с удобным переключателем `RU / EN` в один клик.
